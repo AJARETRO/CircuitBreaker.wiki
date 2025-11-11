@@ -60,7 +60,7 @@ ignored-chunks: []
 
 ### 7. FAQ (Page: `FAQ.md`)
 
-```markdown
+```
 # FAQ & Troubleshooting
 
 **Q: My lag machine isn't being stopped!**
