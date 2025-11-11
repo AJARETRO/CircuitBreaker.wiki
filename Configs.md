@@ -1,4 +1,4 @@
-# Configuration (config.yml)
+``# Configuration (config.yml)
 
 The `config.yml` file, located in `/plugins/CircuitBreaker/`, allows you to tune the plugin's sensitivity.
 
