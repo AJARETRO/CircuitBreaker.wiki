@@ -1,4 +1,4 @@
-![CircuitBreaker Banner](https://i.imgur.com/83p1XfL.png)
+![CircuitBreaker Banner](https://github.com/AJARETRO/CircuitBreaker/blob/master/banner.png?raw=true)
 
 ## Welcome to the CircuitBreaker Wiki!
 
